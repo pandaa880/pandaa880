@@ -17,20 +17,6 @@
 Senior software engineer based in India, frontend-heavy, working across the stack. I work on **real-time trading UIs,
 private-credit infrastructure, TEE-backed oracles, and on-chain attestation on Solana**.
 
-## How I Think About Fintech Products
-
-```txt
-Private financial data -> verifiable computation (TEE) -> on-chain attestation -> UI anyone can check
-```
-
-Trust should be checkable, not claimed:
-
-- Sensitive data stays private; only the minimum result leaves the enclave
-- Every output carries a receipt a third party can verify independently
-- Money is integers, never floats: paise, lamports, basis points
-- Real-time UIs stream directly and degrade gracefully when feeds stall
-- Systems are monitored in production, not just demoed
-
 ## Featured Project
 
 **[TEE Income Oracle](https://github.com/pandaa880/tee-income-oracle)** · [live demo](https://tee-income-oracle-web.vercel.app)
