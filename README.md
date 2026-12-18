@@ -17,35 +17,18 @@
 Senior software engineer based in India, frontend-heavy, working across the stack. I work on **real-time trading UIs,
 private-credit infrastructure, TEE-backed oracles, and on-chain attestation on Solana**.
 
-## How I Think About Fintech Products
-
-```txt
-Private financial data -> verifiable computation (TEE) -> on-chain attestation -> UI anyone can check
-```
-
-Trust should be checkable, not claimed:
-
-- Sensitive data stays private; only the minimum result leaves the enclave
-- Every output carries a receipt a third party can verify independently
-- Money is integers, never floats: paise, lamports, basis points
-- Real-time UIs stream directly and degrade gracefully when feeds stall
-- Systems are monitored in production, not just demoed
-
 ## Featured Project
 
-**[TEE Income Oracle](https://github.com/pandaa880/tee-income-oracle)** · [live demo](https://tee-income-oracle-web.vercel.app)
+**[TEE Income Oracle](https://github.com/pandaa880/tee-income-oracle)** · [demo](https://tee-income-oracle-web.vercel.app)
 
-Proof-of-reserves for loan books: per-loan income receipts for NBFC funders. India's Account Aggregator bank data is checked
-against a funder's criteria inside an AWS Nitro enclave; the resulting tier is attested on
-Solana and verifiable by anyone.
+Helps lenders' funders check borrower income without seeing bank data. A secure enclave checks the data and
+posts only the result to Solana, where anyone can verify it.
 
-- Stack: TypeScript, Rust, Solana (Anchor), AWS Nitro / Marlin Oyster, React + Vite
-- Status (2026-11): v0.5.6, Colosseum hackathon entry, devnet demo live with a 30-min health monitor
-- License: Apache-2.0
+Built with TypeScript, Rust, Solana (Anchor), AWS Nitro and React.
 
 ## Other Work
 
-- **[depth-view](https://github.com/pandaa880/depth-view)**: real-time crypto market terminal streaming from Binance WebSocket, no backend. Work in progress: multiplexed socket with reconnect and live ticker grid done; order book, trade tape and chart next. React, TypeScript.
+- **[depth-view](https://github.com/pandaa880/depth-view)** · [live demo](https://depth-view-tau.vercel.app): real-time crypto market terminal with a watchlist, candlestick chart, order book and trade tape. Streams from Binance in the browser, no backend. React, TypeScript.
 - **[prashantchaudhari.dev](https://github.com/pandaa880/prashantchaudhari.dev)**: personal site and blog. Astro.
 - **Writing:**
   - [Seven checks: verifying an AWS Nitro attestation in the browser](https://prashantchaudhari.dev/posts/seven-checks-nitro-attestation) (2026-11)
