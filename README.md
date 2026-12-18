@@ -29,7 +29,6 @@ Built with TypeScript, Rust, Solana (Anchor), AWS Nitro and React.
 ## Other Work
 
 - **[depth-view](https://github.com/pandaa880/depth-view)** · [live demo](https://depth-view-tau.vercel.app): real-time crypto market terminal with a watchlist, candlestick chart, order book and trade tape. Streams from Binance in the browser, no backend. React, TypeScript.
-- **Open source:** fix for token transfer amounts in Solana Foundation's Mosaic ([PR #154](https://github.com/solana-foundation/mosaic/pull/154), in review).
 - **[prashantchaudhari.dev](https://github.com/pandaa880/prashantchaudhari.dev)**: personal site and blog. Astro.
 - **Writing:**
   - [Seven checks: verifying an AWS Nitro attestation in the browser](https://prashantchaudhari.dev/posts/seven-checks-nitro-attestation) (2026-11)
