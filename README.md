@@ -1,7 +1,7 @@
 <h1 align="center">Prashant Chaudhari</h1>
 
 <p align="center">
-  <b>Software engineer building fintech on Solana, from backend to UI.</b>
+  <b>Full-stack engineer. Payments & AI products.</b>
 </p>
 
 <p align="center">
@@ -14,47 +14,30 @@
 
 ---
 
-Senior software engineer based in India, frontend-heavy, working across the stack. I work on **real-time trading UIs,
-private-credit infrastructure, TEE-backed oracles, and on-chain attestation on Solana**.
+I've worked on credit-card products, and now I write about money movement and how to build reliable software for it.
 
-## Featured Project
+## Projects
 
-**[TEE Income Oracle](https://github.com/pandaa880/tee-income-oracle)** · [demo](https://tee-income-oracle-web.vercel.app)
+- **[Payout engine](https://github.com/pandaa880/allowance-vault)**: pays each claim once, even when the bank's reply gets lost. Built with a double-entry ledger and durable workflows, and tested against a mock payout partner. TypeScript, Postgres, Temporal.
+- **[Treasury agent](https://github.com/pandaa880/squads-treasury-agent)** · [sample report](https://pandaa880.github.io/squads-treasury-agent/report.html): an AI agent that warns a team about risky payments before they approve them. Every number it states is checked against its source. Hackathon build, test funds only.
+- **[Income check](https://github.com/pandaa880/tee-income-oracle)**: lets a lender check a borrower's income without seeing the bank statement. Runs in a secure enclave, and anyone can verify the result. Hackathon build with a simulated bank. Rust, TypeScript, React, AWS Nitro.
+- **[Depth view](https://github.com/pandaa880/depth-view)** · [live demo](https://depth-view-tau.vercel.app): a real-time market screen with a watchlist, chart, order book and trade tape. React, TypeScript.
 
-Helps lenders' funders check borrower income without seeing bank data. A secure enclave checks the data and
-posts only the result to Solana, where anyone can verify it.
+## Writing
 
-Built with TypeScript, Rust, Solana (Anchor), AWS Nitro and React.
+- [Money without floats](https://prashantchaudhari.dev/posts/money-without-floats)
+- [The browser doesn't trust the server](https://prashantchaudhari.dev/posts/the-browser-doesnt-trust-the-server)
+- [Seven checks: verifying an AWS Nitro attestation in the browser](https://prashantchaudhari.dev/posts/seven-checks-nitro-attestation)
 
-## Other Work
-
-- **[depth-view](https://github.com/pandaa880/depth-view)** · [live demo](https://depth-view-tau.vercel.app): real-time crypto market terminal with a watchlist, candlestick chart, order book and trade tape. Streams from Binance in the browser, no backend. React, TypeScript.
-- **[prashantchaudhari.dev](https://github.com/pandaa880/prashantchaudhari.dev)**: personal site and blog. Astro.
-- **Writing:**
-  - [Seven checks: verifying an AWS Nitro attestation in the browser](https://prashantchaudhari.dev/posts/seven-checks-nitro-attestation) (2026-11)
-  - [The browser doesn't trust the server: a Solana frontend that checks its own backend](https://prashantchaudhari.dev/posts/the-browser-doesnt-trust-the-server) (2026-10)
-  - [Money without floats: parsing rupees as integer paise](https://prashantchaudhari.dev/posts/money-without-floats) (2026-10)
+More at [prashantchaudhari.dev](https://prashantchaudhari.dev/posts/).
 
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,astro,tailwind,nodejs,rust,aws,vercel,githubactions,neovim&theme=dark"
-       alt="TypeScript, JavaScript, React, Vite, Astro, Tailwind CSS, Node.js, Rust, AWS, Vercel, GitHub Actions, Neovim" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,astro,tailwind,nodejs,postgres,rust,aws,vercel,githubactions&theme=dark"
+       alt="TypeScript, JavaScript, React, Vite, Astro, Tailwind CSS, Node.js, PostgreSQL, Rust, AWS, Vercel, GitHub Actions" />
 </p>
-
-Frontend: React, TypeScript, Vite, Astro, Tailwind · Web3: Solana (Anchor), on-chain attestation, TEEs (AWS Nitro) · Infra: Vercel, GitHub Actions
-
-## Current Interests
-
-- Private credit and lending rails on Solana
-- TEE-backed oracles and verifiable off-chain computation
-- India's Account Aggregator ecosystem
-- Real-time trading and market-data interfaces
 
 ## Contact
 
-Open to remote software engineering or fullstack roles. Based in India (IST).
-
-- X: [@pandaa880](https://x.com/pandaa880)
-- LinkedIn: [prashant880](https://www.linkedin.com/in/prashant880/)
-- Site and blog: [prashantchaudhari.dev](https://prashantchaudhari.dev)
+Open to remote roles, full-time or contract. Message me on [X](https://x.com/pandaa880) or [LinkedIn](https://www.linkedin.com/in/prashant880/).
