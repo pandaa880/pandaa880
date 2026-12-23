@@ -1,7 +1,7 @@
 <h1 align="center">Prashant Chaudhari</h1>
 
 <p align="center">
-  <b>Full-stack engineer. Payments & AI products.</b>
+  <b>Full-stack engineer</b>
 </p>
 
 <p align="center">
